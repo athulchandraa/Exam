@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+Body{
+     font-family: "Poppins", sans-serif;
+     text-align: center;
+}
+.Containers{
+    margin-top: 20px;
+    width: 100%;
+    height: 400px;
+    background-color: aquamarine;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    /* text-align: center; */
+}
+#ImageBrand{
+    border-radius: 10px;
+    width: 500px;
+}
+.Banners{
+    padding: 20px;
+    /* margin-left: 15%; */
+    width: fit-content;
+    /* text-align: center; */
+    
+}
+#BtnBook{
+    padding: 8px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-right: 10px;
+    width: fit-content;
+}
+#BtnDemo{
+    border: 1px solid blue;
+    padding: 8px;
+    border-radius: 10px;
+    width: fit-content;
+}
+.Cards{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+.TestDesc{
+    background-color: aquamarine;
+}
+.ImgRev{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.TestDesc{
+    display: flex;
+    /* flex-wrap: wrap; */
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 20px;
+}
+.Review{
+    text-align: center;
+    background-color: antiquewhite;
+    padding: 20px;
+    border-radius: 20px;
+}
+.Testimonials{
+    display: flex;
+    /* flex-wrap: wrap; */
+    gap: 40px;
+    justify-content: space-between;
+    padding: 20px;
+}
+.Faq{
+    background-color: aquamarine;
+    text-align: center;
+    margin-top: 20px;
+}
+.List{
+    list-style: none;
+}
+.Special{
+    margin-top: 20px;
+}
+.Ready{
+    width: 100%;
+    height: fit-content;
+    margin-top: 20px;
+    background-color: rgba(0, 0, 255, 0.803);
+    text-align: center;
+    padding-bottom: 10px;
+}
+#ReadyToStart{
+    color: antiquewhite;
+    font-weight: 800;
+}
+#Call{
+    border: none;
+    color: rgb(0, 0, 0);
+    background-color: aquamarine;
+    padding: 10px;
+    font-weight: 700;
+    border-radius: 20px;
+}
+.Footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 20px;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.FootHead{
+    font-weight: 700;
+}
